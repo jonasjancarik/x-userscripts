@@ -1,7 +1,9 @@
 // ==UserScript==
 // @name         X.com Muted Post Hider
 // @namespace    http://tampermonkey.net/
-// @version      0.7
+// @version      0.7.1
+// @updateURL    https://raw.githubusercontent.com/jonasjancarik/x-userscripts/main/hide-muted-posts.user.js
+// @downloadURL  https://raw.githubusercontent.com/jonasjancarik/x-userscripts/main/hide-muted-posts.user.js
 // @description  Hide X's English muted-account notices in conversations and timelines.
 // @match        https://x.com/*
 // @match        https://twitter.com/*
